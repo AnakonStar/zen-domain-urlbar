@@ -1,0 +1,40 @@
+[
+  {
+    "type": "text",
+    "label": "🌐 Zen Domain URL Bar",
+    "margin": "30px 0 15px 0",
+    "size": "20px"
+  },
+  {
+    "type": "text",
+    "label": "Shows only the domain when the URL bar is not focused and reveals the full URL when you click it.",
+    "margin": "10px 0 20px 0",
+    "size": "14px"
+  },
+  {
+    "type": "separator",
+    "label": "⚙️ Behavior",
+    "margin": "20px 0 8px 0"
+  },
+  {
+    "type": "checkbox",
+    "property": "extensions.zendomainurlbar.enabled",
+    "label": "Enable Domain URL Bar",
+    "default": true,
+    "restart": false
+  },
+  {
+    "type": "checkbox",
+    "property": "extensions.zendomainurlbar.centered",
+    "label": "Center the domain when the URL bar is not focused",
+    "default": true,
+    "restart": false
+  },
+  {
+    "type": "checkbox",
+    "property": "extensions.zendomainurlbar.hideWWW",
+    "label": "Hide 'www.' from the displayed domain",
+    "default": false,
+    "restart": false
+  }
+]

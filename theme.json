@@ -1,0 +1,30 @@
+{
+    "id": "zen-domain-urlbar",
+    "name": "Zen Domain URL Bar",
+    "description": "Shows only the current domain in the URL bar when it is not focused and reveals the full URL when focused.",
+    "preferences": "preferences.json",
+    "scripts": {
+        "zen-domain-urlbar.uc.js": {
+            "include": [
+                "chrome://browser/content/browser.xhtml"
+            ]
+        }
+    },
+    "author": "Enzo",
+    "version": "1.1.0",
+    "tags": [
+        "sine",
+        "zen",
+        "URL Bar",
+        "Address Bar",
+        "JavaScript"
+    ],
+    "fork": [
+        "zen"
+    ],
+    "style": {
+        "chrome": "",
+        "content": ""
+    },
+    "no-updates": true
+}
